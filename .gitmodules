@@ -1,3 +1,12 @@
 [submodule "components/sscma-micro/sscma-micro"]
 	path = components/sscma-micro/sscma-micro
 	url = https://github.com/Seeed-Studio/SSCMA-Micro
+[submodule "components/lua"]
+	path = components/lua
+	url = https://github.com/lua/lua.git
+[submodule "components/csi-nn2"]
+	path = components/csi-nn2
+	url = https://github.com/XUANTIE-RV/csi-nn2
+[submodule "components/lua-intf"]
+	path = components/lua-intf
+	url = https://github.com/waldheinz/lua-intf
